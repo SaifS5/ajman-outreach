@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ajman Outreach Checklist</title>
+  <style>
+    :root { --ink:#17212b; --muted:#64748b; --line:#dbe3ea; --blue:#0f6cbd; --bg:#f6f8fb; --card:#fff; --done:#e9f7ef; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Segoe UI,Arial,sans-serif; color:var(--ink); background:var(--bg); }
+    main { max-width:1050px; margin:0 auto; padding:28px 18px 48px; }
+    h1 { margin:0 0 6px; font-size:30px; }
+    .subtitle { color:var(--muted); margin:0 0 22px; }
+    .toolbar { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:18px; }
+    input[type=search] { flex:1; min-width:240px; padding:12px 14px; border:1px solid var(--line); border-radius:9px; font-size:15px; }
+    button { border:0; border-radius:9px; padding:11px 14px; cursor:pointer; background:#e7eef6; color:var(--ink); font-weight:600; }
+    button:hover { background:#d8e6f3; }
+    .summary { background:#eaf3fb; border:1px solid #cfe2f3; border-radius:10px; padding:12px 14px; margin-bottom:18px; }
+    section { background:var(--card); border:1px solid var(--line); border-radius:12px; margin:16px 0; overflow:hidden; }
+    section h2 { margin:0; padding:15px 16px; font-size:20px; border-bottom:1px solid var(--line); }
+    .area { padding:0 16px 8px; color:var(--muted); font-size:13px; }
+    .lead { display:flex; align-items:flex-start; gap:12px; padding:13px 16px; border-top:1px solid #edf1f5; }
+    .lead:first-of-type { border-top:0; }
+    .lead.done { background:var(--done); }
+    .lead input { width:19px; height:19px; margin-top:2px; accent-color:#168a4b; }
+    .details { flex:1; min-width:0; }
+    .name { color:var(--blue); font-weight:700; text-decoration:none; }
+    .name:hover { text-decoration:underline; }
+    .meta { color:var(--muted); font-size:13px; margin-top:4px; }
+    .empty { color:var(--muted); padding:18px 16px; display:none; }
+    footer { color:var(--muted); font-size:12px; margin-top:18px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Ajman Outreach Checklist</h1>
+  <p class="subtitle">Tick a lead after you contact it. Click any business name to open Google Maps.</p>
+  <div class="toolbar">
+    <input id="search" type="search" placeholder="Search by name or area...">
+    <button id="reset" type="button">Reset checkboxes</button>
+  </div>
+  <div class="summary" id="summary"></div>
+
+  <section data-section="clinics">
+    <h2>Clinics — Al Rawda cluster</h2>
+    <div class="area">Work this area together so you can cover nearby clinics efficiently.</div>
+    <div class="lead" data-name="Dr Shamna’s Medical Clinic" data-area="Al Rawda 2" data-address="Sheikh Maktoum Bin Rashid Street, Al Rawda 2, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Dr Shamna’s Medical Clinic</a><div class="meta">Al Rawda 2 · Rating 4.9</div></div></div>
+    <div class="lead" data-name="Jaleel Medical Center" data-area="Al Rawda 2" data-address="Sheikh Ammar Bin Humaid Street, Al Rawda 2, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Jaleel Medical Center</a><div class="meta">Al Rawda 2 · Rating 4.9</div></div></div>
+    <div class="lead" data-name="Rami Medical Center" data-area="Al Rawda 2" data-address="Sheikh Ammar Street, Al Rawda 2, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Rami Medical Center</a><div class="meta">Al Rawda 2 · Rating 4.8</div></div></div>
+    <div class="lead" data-name="City Care Medical Center" data-area="Al Rawda 2" data-address="Sheikh Maktoum Bin Rashid Al Maktoom Street, Al Rawda 2, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">City Care Medical Center</a><div class="meta">Al Rawda 2 · Rating 4.8</div></div></div>
+    <div class="lead" data-name="Al Alaa Medical Center" data-area="Al Rawda" data-address="Hamidiya Habib Building, Sheikh Maktoum Bin Rashid Street, Al Rawda, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Al Alaa Medical Center</a><div class="meta">Al Rawda · Rating 4.9</div></div></div>
+    <div class="lead" data-name="Abdul Aziz Medical Centre" data-area="Al Rawda" data-address="Al Salam Building, Sheikh Maktoum Bin Rashid Street, Al Rawda, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Abdul Aziz Medical Centre</a><div class="meta">Al Rawda · Rating 4.9</div></div></div>
+    <div class="lead" data-name="Maple Medical Center" data-area="Al Rawda 3" data-address="193 Munah Street, Al Rawda 3, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Maple Medical Center</a><div class="meta">Al Rawda 3 · Rating 4.8</div></div></div>
+    <div class="lead" data-name="Viergo Clinic" data-area="Al Rawda 3" data-address="Sheikh Ammar Bin Humaid Street, Al Rawda 3, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Viergo Clinic</a><div class="meta">Al Rawda 3 · Rating 4.9</div></div></div>
+    <div class="lead" data-name="Smart Medical Centre" data-area="Al Rawda 3" data-address="223 Munah Street, Al Rawda 3, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Smart Medical Centre</a><div class="meta">Al Rawda 3 · Rating 4.1</div></div></div>
+    <div class="lead" data-name="Hessa Medical Clinic" data-area="Al Rawda" data-address="Al Reem Building, Damascus Street, Al Rawda, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Hessa Medical Clinic</a><div class="meta">Al Rawda · Rating 4.6</div></div></div>
+    <div class="empty">No matching clinics.</div>
+  </section>
+
+  <section data-section="real-estate">
+    <h2>Real-estate agencies — Al Rawda cluster</h2>
+    <div class="area">No website listed in the source list; mobile numbers and strong ratings selected.</div>
+    <div class="lead" data-name="Mays Al Reem Property Management" data-area="Al Rawda 1" data-address="9GVF+G34, Al Rawda 1, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Mays Al Reem Property Management</a><div class="meta">050 174 5341 · Al Rawda 1 · Rating 5.0</div></div></div>
+    <div class="lead" data-name="Al Jarwan Real Estate" data-area="Al Rawda 3" data-address="Al Rawda 3, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Al Jarwan Real Estate</a><div class="meta">050 281 1190 · Al Rawda 3 · Rating 5.0</div></div></div>
+    <div class="lead" data-name="Golden Avenue Real Estate" data-area="Al Rawda 2" data-address="Baghdad Street, Al Rawda 2, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Golden Avenue Real Estate</a><div class="meta">055 114 1500 · Al Rawda 2 · Rating 5.0</div></div></div>
+    <div class="lead" data-name="Methaq Real Estate" data-area="Al Rawda 2" data-address="Al Rawda 2, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Methaq Real Estate</a><div class="meta">050 459 9278 · Al Rawda 2 · Rating 5.0</div></div></div>
+    <div class="lead" data-name="Al Saeed Real Estate" data-area="Al Rawda 3" data-address="Al Rawda 3, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Al Saeed Real Estate</a><div class="meta">054 447 0901 · Al Rawda 3 · Rating 5.0</div></div></div>
+    <div class="lead" data-name="Moynul Islam Real Estate" data-area="Al Rawda 3" data-address="Al Rawda 3, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Moynul Islam Real Estate</a><div class="meta">055 890 1023 · Al Rawda 3 · Rating 5.0</div></div></div>
+    <div class="lead" data-name="Al Alia Real Estate" data-area="Al Rawda 2" data-address="9GP4+HPV, Al Rawda 2, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Al Alia Real Estate</a><div class="meta">055 555 2731 · Al Rawda 2 · Rating 5.0</div></div></div>
+    <div class="lead" data-name="Al Marmuq Real Estate" data-area="Al Rawda 3" data-address="Al Khartoum Street, Al Rawda 3, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Al Marmuq Real Estate</a><div class="meta">056 440 2778 · Al Rawda 3 · Rating 5.0</div></div></div>
+    <div class="lead" data-name="I and K Real Estate" data-area="Al Rawda 1" data-address="Al Garia Street, Al Rawda 1, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">I and K Real Estate</a><div class="meta">054 991 2120 · Al Rawda 1 · Rating 5.0</div></div></div>
+    <div class="lead" data-name="Mumtaz Real Estate Leasing" data-area="Al Rawda 2" data-address="9GQ9+J3G, Al Rawda 2, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Mumtaz Real Estate Leasing</a><div class="meta">058 189 0063 · Al Rawda 2 · Rating 5.0</div></div></div>
+    <div class="lead" data-name="Al Munir Real Estate" data-area="Al Rawda 1" data-address="Fatima Sultan Building, Al Rawda 1, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Al Munir Real Estate</a><div class="meta">056 723 1828 · Al Rawda 1 · Rating 5.0</div></div></div>
+    <div class="lead" data-name="Yas Real Estate" data-area="Al Rawda 2" data-address="49 Sheikh Ammar Bin Humaid Street, Al Rawda 2, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Yas Real Estate</a><div class="meta">050 393 9225 · Al Rawda 2 · Rating 4.9</div></div></div>
+    <div class="lead" data-name="Droob Real Estate" data-area="Al Rawda 1" data-address="9GRF+44V, Al Rawda 1, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Droob Real Estate</a><div class="meta">056 830 6004 · Al Rawda 1 · Rating 4.7</div></div></div>
+    <div class="lead" data-name="Nawafth Real Estate" data-area="Al Rawda 2" data-address="Baghdad Street, Al Rawda 2, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Nawafth Real Estate</a><div class="meta">050 388 4177 · Al Rawda 2 · Rating 4.5</div></div></div>
+    <div class="lead" data-name="LIO Real Estate" data-area="Al Rawda 3" data-address="Sheikh Maktoum Bin Rashid Street, Damascus Street, Al Rawda 3, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">LIO Real Estate</a><div class="meta">052 389 6923 · Al Rawda 3 · Rating 4.4</div></div></div>
+    <div class="lead" data-name="Al Remal Real Estate" data-area="Al Rawda 2" data-address="Sheikh Ammar Road, Al Rawda 2, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Al Remal Real Estate</a><div class="meta">055 114 2833 · Al Rawda 2 · Rating 4.4</div></div></div>
+    <div class="lead" data-name="Tiba Real Estate" data-area="Al Rawda 1" data-address="Mecca Street, Al Rawda 1, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Tiba Real Estate</a><div class="meta">058 667 2278 · Al Rawda 1 · Rating 4.4</div></div></div>
+    <div class="lead" data-name="Meamar Real Estate" data-area="Al Rawda 3" data-address="Damascus Street, Al Rawda 3, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Meamar Real Estate</a><div class="meta">052 285 2445 · Al Rawda 3 · Rating 4.3</div></div></div>
+    <div class="lead" data-name="Al Oboor Real Estates" data-area="Al Rawda 2" data-address="9GW8+X5G, Mecca Street, Al Rawda 2, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Al Oboor Real Estates</a><div class="meta">055 127 0019 · Al Rawda 2 · Rating 4.3</div></div></div>
+    <div class="lead" data-name="Ruwad Al Sharq Real Estate" data-area="Al Rawda 2" data-address="Al Rawda 2, Ajman, UAE"><input type="checkbox"><div class="details"><a class="name" target="_blank">Ruwad Al Sharq Real Estate</a><div class="meta">058 152 8855 · Al Rawda 2 · Rating 4.2</div></div></div>
+    <div class="empty">No matching real-estate agencies.</div>
+  </section>
+  <footer>Map links use Google Maps search URLs. Verify contact details before visiting or messaging.</footer>
+</main>
+<script>
+  const key = 'ajman-outreach-checklist-v1';
+  const leads = [...document.querySelectorAll('.lead')];
+  const saved = JSON.parse(localStorage.getItem(key) || '{}');
+  leads.forEach((lead, i) => {
+    const id = `${lead.dataset.name}|${lead.dataset.address}`;
+    const box = lead.querySelector('input');
+    const link = lead.querySelector('.name');
+    link.href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`${lead.dataset.name}, ${lead.dataset.address}`);
+    box.checked = !!saved[id];
+    lead.classList.toggle('done', box.checked);
+    box.addEventListener('change', () => {
+      saved[id] = box.checked;
+      localStorage.setItem(key, JSON.stringify(saved));
+      lead.classList.toggle('done', box.checked);
+      updateSummary();
+    });
+  });
+  function updateSummary() {
+    const done = leads.filter(x => x.querySelector('input').checked).length;
+    document.querySelector('#summary').textContent = `${done} of ${leads.length} leads completed`;
+  }
+  function filter() {
+    const q = document.querySelector('#search').value.toLowerCase().trim();
+    document.querySelectorAll('section').forEach(section => {
+      let shown = 0;
+      section.querySelectorAll('.lead').forEach(lead => {
+        const match = !q || `${lead.dataset.name} ${lead.dataset.area} ${lead.dataset.address}`.toLowerCase().includes(q);
+        lead.style.display = match ? 'flex' : 'none';
+        if (match) shown++;
+      });
+      section.querySelector('.empty').style.display = shown ? 'none' : 'block';
+    });
+  }
+  document.querySelector('#search').addEventListener('input', filter);
+  document.querySelector('#reset').addEventListener('click', () => {
+    if (!confirm('Reset all checklist ticks?')) return;
+    localStorage.removeItem(key);
+    leads.forEach(lead => { lead.querySelector('input').checked = false; lead.classList.remove('done'); });
+    updateSummary();
+  });
+  updateSummary();
+</script>
+</body>
+</html>
